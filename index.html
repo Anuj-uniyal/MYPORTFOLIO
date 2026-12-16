@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anuj Uniyal — AI &amp; ML Student · Python &amp; Full-Stack Builder</title>
+  <meta name="description" content="Portfolio of Anuj Uniyal — Second-year Artificial Intelligence & Machine Learning student building AI systems, Python tools, and interactive web applications." />
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@600,700&f[]=cabinet-grotesk@400,500,700,800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=5" />
+</head>
+<body id="top">
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <a href="#top" class="brand">AnujUniyal</a>
+
+    <nav class="site-nav" aria-label="Depot and Sections">
+      <a href="#showcase-section" class="nav-btn nav-btn--red">Showcase</a>
+      <a href="#projects-section" class="nav-btn nav-btn--orange">Projects</a>
+      <button type="button" class="nav-btn nav-btn--blue" data-pick="work" aria-pressed="false">Work</button>
+      <button type="button" class="nav-btn nav-btn--yellow" data-pick="about" aria-pressed="false">About</button>
+      <button type="button" class="nav-btn nav-btn--indigo" data-pick="process" aria-pressed="false">Process</button>
+      <button type="button" class="nav-btn nav-btn--teal" data-pick="contact" aria-pressed="false">Contact</button>
+      <a href="#experience-section" class="nav-btn nav-btn--grey">Experience</a>
+      <a href="#education-section" class="nav-btn nav-btn--blue">Education</a>
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" id="music-toggle" class="pill-btn" aria-pressed="false" title="Toggle ambient depot synth">
+        <span class="pill-ico" aria-hidden="true">♪</span>
+        <span>Music</span>
+      </button>
+      <button type="button" id="sound-toggle" class="pill-btn is-on" aria-pressed="true" title="Toggle crane & container SFX">
+        <span class="pill-ico" aria-hidden="true">🔊</span>
+        <span>SFX</span>
+      </button>
+      <a href="https://codolio.com/profile/anuj_01" target="_blank" rel="noopener noreferrer" class="pill-btn" title="Codolio Profile">
+        <svg class="pill-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        <span>Codolio</span>
+      </a>
+      <a href="https://github.com/Anuj-uniyal" target="_blank" rel="noopener noreferrer" class="pill-btn">
+        <svg class="pill-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.27-.01-1.18-.02-2.14-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.78 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+        <span>GitHub</span>
+      </a>
+      <a href="https://www.linkedin.com/in/anuj-uniyal-346660384/" target="_blank" rel="noopener noreferrer" class="pill-btn">
+        <svg class="pill-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+        <span>LinkedIn</span>
+      </a>
+      <a href="mailto:uniyalanuj361@gmail.com" class="talk-link">Let's Talk ↗</a>
+    </div>
+  </header>
+
+  <!-- Section 0: Interactive 3D Container Depot Hero -->
+  <section id="stage" class="stage" aria-label="Interactive 3D Shipping Container Depot">
+    <div class="stage-bg" aria-hidden="true">
+      <img src="assets/container-ship-bg.jpg" alt="" class="stage-bg-img" />
+      <div class="stage-scrim"></div>
+    </div>
+
+    <div class="depot-line">
+      ANUJ'S DEPOT · <span class="hl">7 CONTAINERS</span> · 2026
+    </div>
+
+    <div class="backdrop-word" aria-hidden="true">PORTFOLIO</div>
+
+    <!-- Overhead Gantry Crane Rail & Trolley -->
+    <div class="rail" aria-hidden="true"></div>
+    <div id="claw" class="claw" aria-hidden="true">
+      <div class="claw-carriage">
+        <span class="claw-wheel"></span>
+        <span class="claw-wheel"></span>
+      </div>
+      <div class="claw-rod"></div>
+      <div class="claw-neck"></div>
+      <div class="claw-span">
+        <span class="claw-arm claw-arm--l"></span>
+        <span class="claw-arm claw-arm--r"></span>
+      </div>
+    </div>
+
+    <!-- Stage Center Target (where active container is lifted & opened) -->
+    <div id="depot-stage" class="depot-stage"></div>
+
+    <!-- 7 Interactive 3D Containers -->
+    <div id="depot" class="depot" role="region" aria-label="Portfolio Containers">
+      <!-- Container 01: Portfolio -->
+      <article class="box-slot is-lifted is-open" data-id="portfolio" data-color="red" style="--x: 11%; --y: 66%; --r: -8deg;">
+        <button type="button" class="container-3d" aria-label="Open Portfolio container">
+          <div class="face face--back"></div>
+          <div class="face face--left"></div>
+          <div class="face face--right"></div>
+          <div class="face face--top"></div>
+          <div class="face face--bottom"></div>
+          <div class="face face--inner-wall">
+            <div class="inner-content">
+              <div class="inner-kicker">01 / AI &amp; ML STUDENT · PYTHON &amp; WEB BUILDER</div>
+              <h1 class="inner-title">Hi, I'm <em class="serif-accent">Anuj Uniyal.</em></h1>
+              <p class="inner-copy">
+                Second-year student pursuing a degree in Artificial Intelligence &amp; Machine Learning,
+                passionate about solving real-world problems through data, code, and technology.
+              </p>
+              <div class="inner-meta">PW IOI · Bengaluru · 581+ DSA/CP Solved · uniyalanuj361@gmail.com</div>
+            </div>
+          </div>
+          <div class="face face--front">
+            <div class="door door--left"><span class="door-label">PORTFOLIO</span></div>
+            <div class="door door--right"><span class="door-tag">ANUJ</span></div>
+          </div>
+        </button>
+      </article>
+
+      <!-- Container 02: The Work -->
+      <article class="box-slot in-pile" data-id="work" data-color="orange" style="--x: 14%; --y: 80%; --r: 9deg;">
+        <button type="button" class="container-3d" aria-label="Open The Work container">
+          <div class="face face--back"></div>
+          <div class="face face--left"></div>
+          <div class="face face--right"></div>
+          <div class="face face--top"></div>
+          <div class="face face--bottom"></div>
+          <div class="face face--inner-wall">
+            <div class="inner-content">
+              <div class="inner-kicker">02 / SHIPPED PROJECTS · VERCEL &amp; GITHUB</div>
+              <h2 class="inner-title">The <em class="serif-accent">work.</em></h2>
+              <ul class="inner-list">
+                <li><strong>CORTEXA</strong> — 3D Socratic AI Tutor across 8 CS/DSA tracks</li>
+                <li><strong>RiftAgent</strong> — AI-powered CI/CD bug detection &amp; PR repair</li>
+                <li><strong>Heritage Loom</strong> — Cultural legacy &amp; artisan showcase</li>
+                <li><strong>KanFlow &amp; DSA</strong> — Kanban task board + 632 GitHub commits</li>
+              </ul>
+            </div>
+          </div>
+          <div class="face face--front">
+            <div class="door door--left"><span class="door-label">THE WORK</span></div>
+            <div class="door door--right"><span class="door-tag">02</span></div>
+          </div>
+        </button>
+      </article>
+
+      <!-- Container 03: About Me -->
+      <article class="box-slot in-pile" data-id="about" data-color="blue" style="--x: 36%; --y: 84%; --r: -6deg;">
+        <button type="button" class="container-3d" aria-label="Open About Me container">
+          <div class="face face--back"></div>
+          <div class="face face--left"></div>
+          <div class="face face--right"></div>
+          <div class="face face--top"></div>
+          <div class="face face--bottom"></div>
+          <div class="face face--inner-wall">
+            <div class="inner-content">
+              <div class="inner-kicker">03 / PW IOI · CODOLIO @ANUJ_01</div>
+              <h2 class="inner-title">A little <em class="serif-accent">about me.</em></h2>
+              <p class="inner-copy">
+                2nd-year AI &amp; ML student at PW IOI. Solved 581+ problems across Codeforces (Pupil · 1282),
+                CodeChef (2★ · 1487), LeetCode (1500), and GFG over 234 active days.
+              </p>
+              <div class="inner-links">
+                <a href="https://codolio.com/profile/anuj_01" target="_blank" rel="noopener noreferrer">Codolio ↗</a>
+                <a href="https://github.com/Anuj-uniyal" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </div>
+          <div class="face face--front">
+            <div class="door door--left"><span class="door-label">ABOUT ME</span></div>
+            <div class="door door--right"><span class="door-tag">03</span></div>
+          </div>
+        </button>
+      </article>
+
+      <!-- Container 04: Process -->
+      <article class="box-slot in-pile" data-id="process" data-color="yellow" style="--x: 61%; --y: 83%; --r: 7deg;">
+        <button type="button" class="container-3d" aria-label="Open Process container">
+          <div class="face face--back"></div>
+          <div class="face face--left"></div>
+          <div class="face face--right"></div>
+          <div class="face face--top"></div>
+          <div class="face face--bottom"></div>
+          <div class="face face--inner-wall">
+            <div class="inner-content">
+              <div class="inner-kicker">04 / LEARNING &amp; ENGINEERING WORKFLOW</div>
+              <h2 class="inner-title">How I <em class="serif-accent">build.</em></h2>
+              <div class="process-steps">
+                <div class="p-step"><span>01</span><strong>Math &amp; Logic</strong><small>First principles &amp; data modeling</small></div>
+                <div class="p-step"><span>02</span><strong>Code &amp; Test</strong><small>Python, C++, React &amp; guardrails</small></div>
+                <div class="p-step"><span>03</span><strong>Ship &amp; Learn</strong><small>Deploy live on Vercel &amp; iterate</small></div>
+              </div>
+            </div>
+          </div>
+          <div class="face face--front">
+            <div class="door door--left"><span class="door-label">PROCESS</span></div>
+            <div class="door door--right"><span class="door-tag">04</span></div>
+          </div>
+        </button>
+      </article>
+
+      <!-- Container 05: Toolkit -->
+      <article class="box-slot in-pile" data-id="toolkit" data-color="grey" style="--x: 86%; --y: 84%; --r: -9deg;">
+        <button type="button" class="container-3d" aria-label="Open Toolkit container">
+          <div class="face face--back"></div>
+          <div class="face face--left"></div>
+          <div class="face face--right"></div>
+          <div class="face face--top"></div>
+          <div class="face face--bottom"></div>
+          <div class="face face--inner-wall">
+            <div class="inner-content">
+              <div class="inner-kicker">05 / LANGUAGES, AI &amp; WEB STACK</div>
+              <h2 class="inner-title">What's in <em class="serif-accent">the box.</em></h2>
+              <div class="inner-pills">
+                <span>Python</span><span>C</span><span>C++</span><span>Java</span>
+                <span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>React</span>
+                <span>Three.js</span><span>Node.js</span><span>MySQL</span><span>Git</span>
+                <span>GitHub</span><span>Vercel</span>
+              </div>
+            </div>
+          </div>
+          <div class="face face--front">
+            <div class="door door--left"><span class="door-label">TOOLKIT</span></div>
+            <div class="door door--right"><span class="door-tag">05</span></div>
+          </div>
+        </button>
+      </article>
+
+      <!-- Container 06: What I Do -->
+      <article class="box-slot in-pile" data-id="whatido" data-color="red" style="--x: 24%; --y: 72%; --r: -12deg;">
+        <button type="button" class="container-3d" aria-label="Open What I Do container">
+          <div class="face face--back"></div>
+          <div class="face face--left"></div>
+          <div class="face face--right"></div>
+          <div class="face face--top"></div>
+          <div class="face face--bottom"></div>
+          <div class="face face--inner-wall">
+            <div class="inner-content">
+              <div class="inner-kicker">06 / FOCUS AREAS &amp; CAPABILITIES</div>
+              <h2 class="inner-title">What <em class="serif-accent">I do.</em></h2>
+              <div class="inner-pills">
+                <span>Machine Learning</span><span>Data Science</span><span>Python Engineering</span>
+                <span>3D Web UI</span><span>AI Tutor Systems</span><span>CI/CD Agents</span>
+                <span>DSA &amp; CP</span><span>Full-Stack Apps</span>
+              </div>
+            </div>
+          </div>
+          <div class="face face--front">
+            <div class="door door--left"><span class="door-label">WHAT I DO</span></div>
+            <div class="door door--right"><span class="door-tag">06</span></div>
+          </div>
+        </button>
+      </article>
+
+      <!-- Container 07: Say Hello -->
+      <article class="box-slot in-pile" data-id="contact" data-color="indigo" style="--x: 78%; --y: 70%; --r: 13deg;">
+        <button type="button" class="container-3d" aria-label="Open Say Hello container">
+          <div class="face face--back"></div>
+          <div class="face face--left"></div>
+          <div class="face face--right"></div>
+          <div class="face face--top"></div>
+          <div class="face face--bottom"></div>
+          <div class="face face--inner-wall">
+            <div class="inner-content">
+              <div class="inner-kicker">07 / SAY HELLO · BENGALURU, INDIA</div>
+              <h2 class="inner-title">Got an <em class="serif-accent">idea?</em></h2>
+              <p class="inner-copy">
+                Eager to connect with like-minded builders, professionals, and mentors in tech,
+                and collaborate on impactful AI &amp; software projects.
+              </p>
+              <div class="inner-links">
+                <a href="mailto:uniyalanuj361@gmail.com">uniyalanuj361@gmail.com ↗</a>
+                <a href="https://codolio.com/profile/anuj_01" target="_blank" rel="noopener noreferrer">Codolio ↗</a>
+                <a href="https://github.com/Anuj-uniyal" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a href="https://www.linkedin.com/in/anuj-uniyal-346660384/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              </div>
+            </div>
+          </div>
+          <div class="face face--front">
+            <div class="door door--left"><span class="door-label">SAY HELLO</span></div>
+            <div class="door door--right"><span class="door-tag">07</span></div>
+          </div>
+        </button>
+      </article>
+    </div>
+
+    <a href="#showcase-section" class="hint-pill">SCROLL FOR SHOWCASE &amp; PROJECTS ↓</a>
+  </section>
+
+  <!-- Section 1: Container 08 — Showcase & Live Deployments -->
+  <section id="showcase-section" class="page-section">
+    <div class="section-shell">
+      <div class="section-topbar">
+        <div class="section-badge">CONTAINER 08 · <span class="hl">SHIPPED SHOWCASE</span> · 8 SCREENS</div>
+        <div class="section-jumps">
+          <a href="#top" class="jump-pill">↑ DEPOT</a>
+          <a href="#projects-section" class="jump-pill jump-pill--yellow">PROJECTS ↓</a>
+        </div>
+      </div>
+
+      <h2 class="section-display-title">SHOWCASE</h2>
+
+      <div class="corrugated-card corrugated-card--indigo">
+        <div class="card-header">
+          <span class="card-header-label">01 / LIVE VERCEL BUILDS &amp; HACKATHON GALLERY</span>
+          <div class="card-controls">
+            <button type="button" id="showcase-pause" class="ctrl-btn">Pause</button>
+            <button type="button" id="showcase-prev" class="ctrl-btn">← Prev</button>
+            <button type="button" id="showcase-next" class="ctrl-btn">Next →</button>
+          </div>
+        </div>
+
+        <div class="card-body hack-showcase-grid">
+          <div class="hack-media-col">
+            <button type="button" id="showcase-stage-btn" class="media-stage" aria-label="Expand showcase image">
+              <img id="showcase-bg" class="media-stage-bg" src="assets/projects/cortexa-1.png" alt="" aria-hidden="true" />
+              <img id="showcase-img" class="media-stage-img" src="assets/projects/cortexa-1.png" alt="CORTEXA 3D Socratic AI Tutor Overview" />
+              <span class="media-expand-badge">Expand ↗</span>
+            </button>
+            <div id="showcase-thumbs" class="thumb-strip" role="tablist" aria-label="Showcase thumbnails"></div>
+          </div>
+
+          <div class="hack-info-col">
+            <div class="hack-meta-row">
+              <span id="showcase-kicker" class="hack-kicker">AI &amp; 3D EDTECH · CORTEXA</span>
+              <span id="showcase-counter" class="counter-pill">01 / 08</span>
+            </div>
+            <h3 id="showcase-title" class="hack-title">CORTEXA — Interactive 3D Socratic AI Tutor</h3>
+            <p id="showcase-desc" class="hack-desc">
+              Guarded 3D CS/DSA learning workspace across 8 interactive tracks with WebGL Three.js visuals, complexity graphs, voice I/O, and an HMAC-signed Socratic engine.
+            </p>
+            <div id="showcase-cred" class="cred-box">
+              React 18 · Three.js / R3F · Node.js · Gemini API · 74 Passing Tests
+            </div>
+
+            <div class="mini-stats-row">
+              <div class="mini-stat">
+                <strong>632+</strong>
+                <span>GitHub Commits '26</span>
+              </div>
+              <div class="mini-stat">
+                <strong>5+ Live</strong>
+                <span>Vercel Apps</span>
+              </div>
+              <div class="mini-stat">
+                <strong>20 Repos</strong>
+                <span>Public on GitHub</span>
+              </div>
+            </div>
+
+            <div id="showcase-pills" class="selector-pills"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Container 09 — Projects & GitHub Telemetry -->
+  <section id="projects-section" class="page-section">
+    <div class="section-shell">
+      <div class="section-topbar">
+        <div class="section-badge">CONTAINER 09 · <span class="hl">FEATURED BUILDS</span> · 6 PROJECTS</div>
+        <div class="section-jumps">
+          <a href="#showcase-section" class="jump-pill">↑ SHOWCASE</a>
+          <a href="#top" class="jump-pill">↑ DEPOT</a>
+          <a href="#about-section" class="jump-pill jump-pill--yellow">ABOUT ME ↓</a>
+        </div>
+      </div>
+
+      <h2 class="section-display-title">PROJECTS</h2>
+
+      <div id="proj-tabs" class="proj-tabs" role="tablist" aria-label="Featured Projects"></div>
+
+      <!-- Featured Project Showcase Window -->
+      <div id="proj-window" class="corrugated-card corrugated-card--red proj-window">
+        <div class="card-header">
+          <span id="proj-header-label" class="card-header-label">01 / CORTEXA — 3D SOCRATIC AI TUTOR</span>
+          <div class="card-controls">
+            <button type="button" id="proj-prev" class="ctrl-btn">← Prev</button>
+            <button type="button" id="proj-next" class="ctrl-btn">Next →</button>
+          </div>
+        </div>
+
+        <div class="card-body proj-window-grid">
+          <div class="proj-details-col">
+            <div id="proj-tagline" class="proj-tagline">AI EDTECH · THREE.JS · NODE.JS · GEMINI API</div>
+            <h3 id="proj-title" class="proj-title">CORTEXA — 3D Socratic AI Tutor</h3>
+
+            <div class="proj-block">
+              <h4>About the Project</h4>
+              <p id="proj-about"></p>
+            </div>
+
+            <div class="proj-block">
+              <h4>What It Solves</h4>
+              <p id="proj-solves"></p>
+            </div>
+
+            <ul id="proj-bullets" class="proj-bullets"></ul>
+
+            <div id="proj-stack" class="stack-pills"></div>
+
+            <div class="proj-cta-row">
+              <a id="proj-live-btn" href="#" target="_blank" rel="noopener noreferrer" class="cta-btn cta-btn--accent">Live Demo ↗</a>
+              <a id="proj-repo-btn" href="#" target="_blank" rel="noopener noreferrer" class="cta-btn cta-btn--ghost">GitHub Repo ↗</a>
+            </div>
+          </div>
+
+          <div class="proj-preview-col">
+            <div class="browser-viewport">
+              <button type="button" id="proj-expand-btn" class="viewport-stage" aria-label="Expand project preview">
+                <img id="proj-preview-img" src="assets/projects/cortexa-1.png" alt="Project screenshot" />
+                <div id="proj-preview-placeholder" class="viewport-placeholder" hidden>
+                  <span class="vp-tag">SOURCE REPOSITORY</span>
+                  <strong id="vp-title">Project</strong>
+                  <p id="vp-sub">Verified repository on github.com/Anuj-uniyal</p>
+                </div>
+                <span class="viewport-badge-tl">Expand ↗</span>
+                <span id="proj-photo-counter" class="viewport-badge-tr">Photo 1/3</span>
+              </button>
+            </div>
+
+            <div id="proj-slot-thumbs" class="proj-slot-thumbs"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 Project Mini-Cards Grid -->
+      <div id="proj-mini-grid" class="proj-mini-grid"></div>
+
+      <!-- GitHub Telemetry Live Commit Map -->
+      <div class="corrugated-card corrugated-card--indigo gh-box">
+        <div class="card-header">
+          <span class="card-header-label">GITHUB TELEMETRY · LIVE COMMIT MAP</span>
+          <div class="card-controls">
+            <span class="gh-live-pill"><span class="gh-dot"></span> LIVE</span>
+            <button type="button" id="gh-refresh" class="ctrl-btn">REFRESH ↻</button>
+            <a href="https://github.com/Anuj-uniyal" target="_blank" rel="noopener noreferrer" class="ctrl-btn">@ANUJ-UNIYAL ↗</a>
+          </div>
+        </div>
+
+        <div class="card-body gh-body">
+          <div class="gh-headline-wrap">
+            <h3 class="gh-headline">
+              <span id="gh-total">632</span> <em class="serif-accent">contributions</em> in the last year
+            </h3>
+            <p id="gh-sub" class="gh-sub">Live from github.com/Anuj-uniyal · Verified 2026 activity</p>
+          </div>
+
+          <div class="gh-stats-row">
+            <div class="gh-stat-card">
+              <strong id="gh-active-days">165</strong>
+              <span>ACTIVE DAYS</span>
+            </div>
+            <div class="gh-stat-card">
+              <strong id="gh-current-streak">9d</strong>
+              <span>DEC ACTIVE DAYS</span>
+            </div>
+            <div class="gh-stat-card">
+              <strong id="gh-best-streak">28d</strong>
+              <span>PEAK MONTH (FEB)</span>
+            </div>
+          </div>
+
+          <div class="gh-heatmap-panel">
+            <div id="gh-months" class="gh-months"></div>
+            <div class="gh-grid-wrap">
+              <div class="gh-weekdays" aria-hidden="true">
+                <span>Mon</span>
+                <span>Wed</span>
+                <span>Fri</span>
+              </div>
+              <div id="gh-grid" class="gh-grid" role="grid" aria-label="GitHub contribution heatmap"></div>
+            </div>
+          </div>
+
+          <div class="gh-footer-row">
+            <span id="gh-tooltip-readout" class="gh-tooltip-readout">Hover any square to inspect daily activity.</span>
+            <div class="gh-legend">
+              <span>Less</span>
+              <i class="lvl-0"></i>
+              <i class="lvl-1"></i>
+              <i class="lvl-2"></i>
+              <i class="lvl-3"></i>
+              <i class="lvl-4"></i>
+              <span>More</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Container 10 — Full Dossier / About Me -->
+  <section id="about-section" class="page-section">
+    <div class="section-shell">
+      <div class="section-topbar">
+        <div class="section-badge">CONTAINER 10 · <span class="hl">FULL DOSSIER</span> · BENGALURU, INDIA</div>
+        <div class="section-jumps">
+          <a href="#projects-section" class="jump-pill">↑ PROJECTS</a>
+          <a href="#top" class="jump-pill">↑ DEPOT</a>
+          <a href="#experience-section" class="jump-pill jump-pill--yellow">EXPERIENCE ↓</a>
+        </div>
+      </div>
+
+      <h2 class="section-display-title">ABOUT ME</h2>
+
+      <div class="about-grid">
+        <!-- Left Column -->
+        <div class="about-col">
+          <div class="corrugated-card corrugated-card--red">
+            <div class="card-header">
+              <span class="card-header-label">01 / ABOUT ME</span>
+              <span class="card-header-tag">ANUJ UNIYAL</span>
+            </div>
+            <div class="card-body about-dossier-body">
+              <h3 class="about-lead">Learner. Builder. <em class="serif-accent">Problem-Solver.</em></h3>
+              <p>
+                I'm a second-year student pursuing a degree in <strong>Artificial Intelligence &amp; Machine Learning</strong>,
+                passionate about solving real-world problems through data and technology.
+              </p>
+              <p>
+                I'm currently exploring foundational concepts in programming, mathematics, and AI, and actively
+                working on building projects and expanding my knowledge in <strong>machine learning</strong>,
+                <strong>data science</strong>, and <strong>Python</strong> — alongside full-stack web apps like
+                <strong>CORTEXA</strong> and <strong>RiftAgent</strong>.
+              </p>
+              <p>
+                I'm eager to connect with like-minded individuals, professionals, and mentors in the tech space,
+                and excited to contribute to impactful projects in the future.
+              </p>
+
+              <div class="about-tracks">
+                <div class="track-box">
+                  <strong>Artificial Intelligence &amp; ML</strong>
+                  <span>2nd-Year Undergraduate · Python, Math &amp; Data Science</span>
+                </div>
+                <div class="track-box">
+                  <strong>DSA &amp; Full-Stack Engineering</strong>
+                  <span>C, C++, Java, React &amp; Vercel Deployments</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Coding Profiles & Achievements Carousel -->
+          <div class="corrugated-card corrugated-card--yellow">
+            <div class="card-header card-header--dark">
+              <span class="card-header-label">05 / CODING PLATFORMS &amp; PROFILES</span>
+              <div class="card-controls">
+                <button type="button" id="profile-pause" class="ctrl-btn ctrl-btn--dark">Pause</button>
+                <button type="button" id="profile-prev" class="ctrl-btn ctrl-btn--dark">←</button>
+                <button type="button" id="profile-next" class="ctrl-btn ctrl-btn--dark">→</button>
+              </div>
+            </div>
+            <div class="card-body profile-carousel-body">
+              <div class="profile-card-visual">
+                <div class="pcv-top">
+                  <span id="pcv-badge" class="pcv-badge">GITHUB PROFILE</span>
+                  <span id="pcv-counter" class="counter-pill">01 / 04</span>
+                </div>
+                <h4 id="pcv-title" class="pcv-title">github.com/Anuj-uniyal</h4>
+                <p id="pcv-desc" class="pcv-desc">
+                  632 contributions in 2026 across 20 public repositories covering DSA in C/C++, Python ML, 3D AI Tutoring, and automated CI/CD agents.
+                </p>
+                <div id="pcv-metrics" class="pcv-metrics"></div>
+                <a id="pcv-link" href="https://github.com/Anuj-uniyal" target="_blank" rel="noopener noreferrer" class="cta-btn cta-btn--accent">Open Profile ↗</a>
+              </div>
+              <div id="profile-pills" class="selector-pills"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="about-col">
+          <div class="corrugated-card corrugated-card--yellow">
+            <div class="card-header card-header--dark">
+              <span class="card-header-label">02 / PROOF OF WORK</span>
+              <span class="card-header-tag">STATS</span>
+            </div>
+            <div class="card-body stats-grid-4">
+              <div class="stat-tile">
+                <strong>581</strong>
+                <span>DSA &amp; CP problems solved across 4 platforms on Codolio</span>
+              </div>
+              <div class="stat-tile">
+                <strong>632+</strong>
+                <span>GitHub contributions across 20 public repositories</span>
+              </div>
+              <div class="stat-tile">
+                <strong>234</strong>
+                <span>Active coding days · Codeforces Pupil (1282) &amp; CodeChef 2★</span>
+              </div>
+              <div class="stat-tile">
+                <strong>5+</strong>
+                <span>Live web apps deployed on Vercel</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="corrugated-card corrugated-card--blue">
+            <div class="card-header">
+              <span class="card-header-label">03 / WHAT I'M FOCUSED ON</span>
+              <span class="card-header-tag">MILESTONES</span>
+            </div>
+            <div class="card-body">
+              <ul class="milestones-list">
+                <li>Building <strong>CORTEXA</strong>, an interactive 3D Socratic AI tutor with 74 automated tests</li>
+                <li>Developing <strong>RiftAgent</strong>, an automated Python + React CI/CD bug detection agent</li>
+                <li>Maintaining <strong>632+ GitHub contributions</strong> in 2026 with consistent monthly commits</li>
+                <li>Practicing DSA &amp; Competitive Programming on <strong>LeetCode, Codeforces &amp; HackerRank</strong></li>
+                <li>Deepening foundations in <strong>Python, Mathematics, Machine Learning &amp; Data Science</strong></li>
+                <li>Shipping real-world full-stack prototypes and exploring <strong>hackathons</strong> in Bengaluru</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="corrugated-card corrugated-card--orange">
+            <div class="card-header">
+              <span class="card-header-label">04 / LET'S CONNECT</span>
+              <span class="card-header-tag">CONTACT</span>
+            </div>
+            <div class="card-body connect-body">
+              <p>
+                Eager to connect with like-minded individuals, professionals, and mentors in the tech space,
+                and contribute to impactful AI &amp; software projects.
+              </p>
+              <div class="connect-pills">
+                <a href="mailto:uniyalanuj361@gmail.com" class="connect-pill connect-pill--primary">uniyalanuj361@gmail.com ↗</a>
+                <a href="https://codolio.com/profile/anuj_01" target="_blank" rel="noopener noreferrer" class="connect-pill">Codolio (@anuj_01) ↗</a>
+                <a href="https://github.com/Anuj-uniyal" target="_blank" rel="noopener noreferrer" class="connect-pill">GitHub ↗</a>
+                <a href="https://www.linkedin.com/in/anuj-uniyal-346660384/" target="_blank" rel="noopener noreferrer" class="connect-pill">LinkedIn ↗</a>
+                <a href="https://leetcode.com/u/Anuj_Uniyal1/" target="_blank" rel="noopener noreferrer" class="connect-pill">LeetCode ↗</a>
+                <a href="https://vercel.com/anuj-uniyals-projects" target="_blank" rel="noopener noreferrer" class="connect-pill">Vercel ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Container 11 — Experience & Builder Timeline -->
+  <section id="experience-section" class="page-section">
+    <div class="section-shell">
+      <div class="section-topbar">
+        <div class="section-badge">CONTAINER 11 · <span class="hl">EXPERIENCE &amp; JOURNEY</span> · 4 TRACKS</div>
+        <div class="section-jumps">
+          <a href="#about-section" class="jump-pill">↑ ABOUT ME</a>
+          <a href="#top" class="jump-pill">↑ DEPOT</a>
+          <a href="#education-section" class="jump-pill jump-pill--yellow">EDUCATION ↓</a>
+        </div>
+      </div>
+
+      <h2 class="section-display-title">EXPERIENCE</h2>
+
+      <div class="exp-intro">
+        <h3>Building in the <em class="serif-accent">real world.</em></h3>
+        <p>From interactive 3D AI tutoring systems and automated CI/CD bug-repair agents to full-stack Vercel apps and daily DSA practice.</p>
+      </div>
+
+      <div class="exp-timeline">
+        <div class="exp-item">
+          <div class="exp-rail-node">01</div>
+          <div class="corrugated-card corrugated-card--red">
+            <div class="card-header">
+              <span class="card-header-label">EXP 01 · AI &amp; 3D EDTECH BUILDER</span>
+              <span class="card-header-tag">DEC 2026 · LIVE</span>
+            </div>
+            <div class="card-body exp-card-body">
+              <div class="exp-role-head">
+                <div class="exp-badge-logo exp-badge-logo--purple">CX</div>
+                <div>
+                  <h3>Creator &amp; Builder — CORTEXA (AiTutor)</h3>
+                  <div class="exp-sub">Interactive 3D Socratic AI Tutor · Bengaluru, India</div>
+                </div>
+              </div>
+              <p>
+                Built an injection-hardened, interactive 3D CS &amp; DSA learning assistant powered by React Three Fiber and Node.js across 8 interactive computer science tracks.
+              </p>
+              <ul>
+                <li>Engineered an application-enforced 4-turn Socratic state machine with HMAC-SHA256 stateless tokens and 25+ prompt-injection guards.</li>
+                <li>Built interactive 3D WebGL visualizations, SVG complexity charts, and Web Speech API voice narration.</li>
+                <li>Verified with 74 automated tests (68 backend/security + 6 UI suites) and deployed live on Vercel.</li>
+              </ul>
+              <div class="stack-pills">
+                <span>React 18</span><span>Three.js / R3F</span><span>Node.js</span><span>Gemini API</span><span>HMAC-SHA256</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-rail-node">02</div>
+          <div class="corrugated-card corrugated-card--yellow">
+            <div class="card-header card-header--dark">
+              <span class="card-header-label">EXP 02 · AI AUTOMATION &amp; CI/CD</span>
+              <span class="card-header-tag">FEB 2026 · LIVE</span>
+            </div>
+            <div class="card-body exp-card-body">
+              <div class="exp-role-head">
+                <div class="exp-badge-logo exp-badge-logo--teal">RA</div>
+                <div>
+                  <h3>Developer — RiftAgent (CI-CD-Agent)</h3>
+                  <div class="exp-sub">AI-Powered Bug Detection &amp; Automated Fixing Tool</div>
+                </div>
+              </div>
+              <p>
+                Designed a full-stack autonomous code-repair pipeline combining a Python analysis engine, Express API, and React dashboard.
+              </p>
+              <ul>
+                <li>Built automated Git repository cloning, smart branch creation, Ruff/test execution, and error classification.</li>
+                <li>Integrated AI patch generation, automated commit/push workflows, and Pull Request automation via PyGithub.</li>
+                <li>Shipped live dashboard UI on Vercel with dark gradient hero and feature telemetry.</li>
+              </ul>
+              <div class="stack-pills">
+                <span>Python</span><span>React + Vite</span><span>Express.js</span><span>PyGithub</span><span>OpenAI API</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-rail-node">03</div>
+          <div class="corrugated-card corrugated-card--orange">
+            <div class="card-header">
+              <span class="card-header-label">EXP 03 · WEB &amp; FRONTEND ENGINEERING</span>
+              <span class="card-header-tag">2025 – PRESENT</span>
+            </div>
+            <div class="card-body exp-card-body">
+              <div class="exp-role-head">
+                <div class="exp-badge-logo exp-badge-logo--amber">WEB</div>
+                <div>
+                  <h3>Web Developer — Vercel Deployments &amp; UI Systems</h3>
+                  <div class="exp-sub">Independent Projects · HTML5, CSS3, JavaScript &amp; React</div>
+                </div>
+              </div>
+              <p>
+                Rapidly prototyped and shipped responsive web experiences and productivity tools from zero to live Vercel URLs.
+              </p>
+              <ul>
+                <li>Built <strong>KanFlow</strong> (Kanban Task Board) with drag-and-drop columns, priority tagging, and <code>localStorage</code> state persistence.</li>
+                <li>Created <strong>The Heritage Loom (Garuda)</strong>, celebrating Indian artisan legacies with interactive galleries and dark-mode UI.</li>
+                <li>Developed <strong>OSW_01</strong> and multiple foundational UI clones during first-year engineering sprints.</li>
+              </ul>
+              <div class="stack-pills">
+                <span>JavaScript</span><span>HTML5 &amp; CSS3</span><span>Tailwind CSS</span><span>Vercel</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-rail-node">04</div>
+          <div class="corrugated-card corrugated-card--indigo">
+            <div class="card-header">
+              <span class="card-header-label">EXP 04 · ALGORITHMS &amp; COMPETITIVE CODING</span>
+              <span class="card-header-tag">ONGOING</span>
+            </div>
+            <div class="card-body exp-card-body">
+              <div class="exp-role-head">
+                <div class="exp-badge-logo exp-badge-logo--blue">DSA</div>
+                <div>
+                  <h3>Competitive Programmer &amp; AI/ML Learner</h3>
+                  <div class="exp-sub">LeetCode · Codeforces · HackerRank · GitHub (632+ Contributions)</div>
+                </div>
+              </div>
+              <p>
+                Consistent daily problem-solving across C, C++, Java, and Python while building mathematical fluency for Machine Learning &amp; Data Science.
+              </p>
+              <ul>
+                <li>Maintained dedicated open repositories: <code>DSA</code>, <code>Practicing-Competitive-Programming-CodeForces-</code>, <code>Problem_Solving_Cpp</code>, and <code>LearningPythonForML</code>.</li>
+                <li>Logged 632+ GitHub contributions in 2026, including 80 commits in December across DSA and AiTutor.</li>
+              </ul>
+              <div class="stack-pills">
+                <span>C++</span><span>C</span><span>Python</span><span>Java</span><span>Algorithms</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Container 12 — Education -->
+  <section id="education-section" class="page-section">
+    <div class="section-shell">
+      <div class="section-topbar">
+        <div class="section-badge">CONTAINER 12 · <span class="hl">EDUCATION</span> · ACADEMIC FOUNDATION</div>
+        <div class="section-jumps">
+          <a href="#experience-section" class="jump-pill">↑ EXPERIENCE</a>
+          <a href="#top" class="jump-pill jump-pill--yellow">↑ BACK TO DEPOT</a>
+        </div>
+      </div>
+
+      <h2 class="section-display-title">EDUCATION</h2>
+
+      <div class="exp-intro">
+        <h3>Built on <em class="serif-accent">strong roots.</em></h3>
+        <p>Combining a formal degree in Artificial Intelligence &amp; Machine Learning with hands-on Python, data science, and software engineering projects.</p>
+      </div>
+
+      <div class="edu-grid">
+        <div class="corrugated-card corrugated-card--blue edu-card-wide">
+          <div class="card-header">
+            <span class="card-header-label">EDU 01 · UNDERGRADUATE DEGREE · 2ND YEAR</span>
+            <span class="card-header-tag">PURSUING</span>
+          </div>
+          <div class="card-body edu-wide-body">
+            <div class="edu-logos-row">
+              <div class="edu-logo-badge">PW IOI</div>
+              <div class="edu-logo-badge edu-logo-badge--dark">AI/ML</div>
+            </div>
+            <div class="edu-inner-split">
+              <div class="edu-subcard">
+                <span class="edu-sub-kicker">INSTITUTE &amp; DEGREE TRACK</span>
+                <h4>PW Institute of Innovation (PW IOI)</h4>
+                <p>Artificial Intelligence &amp; Machine Learning · 2nd Year · Bengaluru</p>
+                <span class="edu-sub-date">2ND YEAR · PURSUING</span>
+              </div>
+              <div class="edu-subcard">
+                <span class="edu-sub-kicker">CORE FOCUS AREAS</span>
+                <h4>Python, Mathematics, Data Science &amp; DSA</h4>
+                <p>Foundational CS, Linear Algebra, Probability, ML &amp; Full-Stack Systems</p>
+                <span class="edu-sub-date">GITHUB · 20 PUBLIC REPOS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="corrugated-card corrugated-card--orange">
+          <div class="card-header">
+            <span class="card-header-label">EDU 02 · COMPETITIVE &amp; APPLIED CS</span>
+            <span class="card-header-tag">ACTIVE</span>
+          </div>
+          <div class="card-body edu-small-body">
+            <div class="edu-small-top">
+              <div class="edu-crest">DSA</div>
+              <div class="edu-score-box">
+                <strong>581</strong>
+                <span>CODOLIO SOLVED</span>
+              </div>
+            </div>
+            <h4>Data Structures, Algorithms &amp; CP</h4>
+            <p>Codeforces (Pupil · 1282), CodeChef (2★ · 1487), LeetCode (1500) &amp; GFG</p>
+            <span class="edu-sub-date">PRACTICE · CONTINUOUS</span>
+          </div>
+        </div>
+
+        <div class="corrugated-card corrugated-card--yellow">
+          <div class="card-header card-header--dark">
+            <span class="card-header-label">EDU 03 · APPLIED AI &amp; WEB LAB</span>
+            <span class="card-header-tag">SHIPPED</span>
+          </div>
+          <div class="card-body edu-small-body">
+            <div class="edu-small-top">
+              <div class="edu-crest edu-crest--dark">ML</div>
+              <div class="edu-score-box edu-score-box--yellow">
+                <strong>5+</strong>
+                <span>VERCEL APPS</span>
+              </div>
+            </div>
+            <h4>Real-World AI &amp; Full-Stack Builds</h4>
+            <p>CORTEXA 3D Tutor, RiftAgent CI/CD, Heritage Loom &amp; KanFlow</p>
+            <span class="edu-sub-date">LIVE · VERCEL &amp; GITHUB</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Image Lightbox Modal -->
+  <div id="lightbox" class="lightbox" hidden aria-modal="true" role="dialog" aria-label="Image preview">
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close preview">✕</button>
+    <img id="lightbox-img" src="" alt="Expanded view" />
+    <div id="lightbox-caption" class="lightbox-caption"></div>
+  </div>
+
+  <script src="app.js?v=5"></script>
+</body>
+</html>
